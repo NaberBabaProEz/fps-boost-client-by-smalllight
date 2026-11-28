@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "smalllight-client-beta",
+	"version": "${version}",
+	"name": "Fps Boost Client",
+	"description": "Fps Boost Client By SmallLighT",
+	"authors": [
+		"SmallLighT"
+	],
+	"contact": {
+		"homepage": "https://github.com",
+		"sources": "https://github.com"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/smalllight-client-beta/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"smalllightclientbeta.SmallLighTClientBeta"
+		],
+		"client": [
+			"smalllightclientbeta.client.SmallLighTClientBetaClient"
+		]
+	},
+	"mixins": [
+		"smalllight-client-beta.mixins.json",
+		{
+			"config": "smalllight-client-beta.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
